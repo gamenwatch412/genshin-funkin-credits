@@ -20,7 +20,7 @@ This project would not have been possible without the creativity, talent, and de
 | Minja | Beta tester | [YouTube](https://www.youtube.com/channel/UC1bs54iU3nxb1i-MH9H6MSQ) |
 | Rainbow1225 | Moral and mental support, additional background artist | [YouTube](https://www.youtube.com/channel/UCPk5BmcnOj-zPJlz14_Inog) |
 | RedFlaim | Creator of Hu Tao, Chongyun, and Xingqiu sprites, and Liyue background | [GameBanana](https://gamebanana.com/members/1873543) |
-| Kurxmi | Artist for Keqing and Kaaya sprites | [GameBanana](https://gamebanana.com/members/1837776) |
+| Kurxmi | Artist for Keqing and Kaeya sprites | [GameBanana](https://gamebanana.com/members/1837776) |
 | Fenveon | Artist for Venti sprite | [GameBanana](https://gamebanana.com/members/1775140) |
 | Ghost1971029 | Script developer for note camera movement | [GameBanana](https://gamebanana.com/members/1971029) |
 | fnfgf20 | Script developer for rain | [GameBanana](https://gamebanana.com/members/1987843) |
@@ -89,7 +89,7 @@ The following individuals are credited as the original voice sources for their r
 
 Genshin Funkin' is an unofficial, non-commercial fan project created out of appreciation for Genshin Impact and Friday Night Funkin'.
 
-This project is not affiliated with, endorsed by, or sponsored by HoYoverse, the Funkin' Crew, or their respective partners.
+This project is not affiliated with, endorsed by, or sponsored by HOYOVERSE, the Funkin' Crew, or their respective partners.
 
 All third-party characters, music, artwork, assets, and other intellectual property belong to their respective creators and rightful owners. No ownership over third-party material is claimed.
 
