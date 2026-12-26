@@ -2,6 +2,18 @@ An official archive of credits and attributions for Genshin Funkin', documenting
 
 This project would not have been possible without the creativity, talent, and dedication of the individuals and communities listed below.
 
+## Downloads
+
+<p align="center">
+  <a href="https://gamebanana.com/mods/339310">
+    <img src="images/gamebanana.png" alt="GameBanana" width="300">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://gamejolt.com/games/genshinfunkin/667793">
+    <img src="images/gamejolt.png" alt="Game Jolt" width="300">
+  </a>
+</p>
+
 ## Table of Contents
 
 - [Genshin Funkin'](#genshin-funkin)
